@@ -1,0 +1,481 @@
+[INFO] 2026-03-30 15:20:46,854 excel_reader — Reading Excel file: sample_data.xlsx
+[INFO] 2026-03-30 15:20:47,479 excel_reader — Cleaned DataFrame: 4983 rows | Report: {'file': 'sample_data.xlsx', 'errors': [], 'warnings': ['Dropped 16 rows missing txn_id or amount', 'Removed 1 duplicate txn_id rows'], 'rows_dropped': 16, 'raw_rows': 5000, 'clean_rows': 4983}
+[INFO] 2026-03-30 15:20:47,479 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:20:47,515 polars_analytics — Analytics complete — daily_totals=4161 rows, enriched=4717 rows
+[INFO] 2026-03-30 15:20:47,554 pickle_store — Saved pickle: processed_df_20260330_095047_ee1e0f60.pkl | rows=4717 | checksum=a9fb527c124b95ca…
+[INFO] 2026-03-30 15:20:47,577 pickle_store — Pickle verified OK — rows=4717 | file=processed_df_20260330_095047_ee1e0f60.pkl
+[WARNING] 2026-03-30 15:20:51,846 postgres_store — Postgres unavailable (connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+). Running in mock mode.
+[INFO] 2026-03-30 15:20:51,895 excel_reader — Reading Excel file: sample_data.xlsx
+[INFO] 2026-03-30 15:20:52,314 excel_reader — Cleaned DataFrame: 4983 rows | Report: {'file': 'sample_data.xlsx', 'errors': [], 'warnings': ['Dropped 16 rows missing txn_id or amount', 'Removed 1 duplicate txn_id rows'], 'rows_dropped': 16, 'raw_rows': 5000, 'clean_rows': 4983}
+[INFO] 2026-03-30 15:20:52,314 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:20:52,342 polars_analytics — Analytics complete — daily_totals=4161 rows, enriched=4717 rows
+[INFO] 2026-03-30 15:20:52,350 pickle_store — Saved pickle: processed_df_20260330_095052_9a9af630.pkl | rows=4717 | checksum=a9fb527c124b95ca…
+[WARNING] 2026-03-30 15:20:56,438 postgres_store — Postgres unavailable (connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+). Running in mock mode.
+[INFO] 2026-03-30 15:20:56,438 postgres_store — [MOCK] setup_tables skipped — no DB connection.
+[INFO] 2026-03-30 15:20:56,439 postgres_store — [MOCK] Would insert 4717 rows into Postgres.
+[INFO] 2026-03-30 15:20:56,453 views — Pipeline SUCCESS: sample_data.xlsx
+[INFO] 2026-03-30 15:21:25,538 pickle_store — Saved pickle: processed_df_20260330_095125_c4a2c8e1.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[INFO] 2026-03-30 15:21:25,557 pickle_store — Pickle verified OK — rows=10 | file=processed_df_20260330_095125_c4a2c8e1.pkl
+[INFO] 2026-03-30 15:21:25,564 pickle_store — Saved pickle: processed_df_20260330_095125_5ff16544.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[ERROR] 2026-03-30 15:21:25,611 pickle_store — Checksum mismatch — stored=deadbeefdeadbeef, actual=be3e905afe3d13ac
+[INFO] 2026-03-30 15:21:25,619 postgres_store — [MOCK] Would insert 10 rows into Postgres.
+[INFO] 2026-03-30 15:21:25,623 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:25,636 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:21:25,643 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:25,647 polars_analytics — Analytics complete — daily_totals=2 rows, enriched=2 rows
+[INFO] 2026-03-30 15:21:25,652 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:25,653 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:21:25,668 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:25,672 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:21:25,676 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:25,680 polars_analytics — Analytics complete — daily_totals=3 rows, enriched=3 rows
+[INFO] 2026-03-30 15:21:25,682 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:25,687 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:21:25,713 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-0\test_valid_file_returns_all_co0\test_data.xlsx
+[INFO] 2026-03-30 15:21:25,743 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-0\\test_valid_file_returns_all_co0\\test_data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:21:25,770 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-0\test_missing_column_raises0\data.xlsx
+[INFO] 2026-03-30 15:21:25,817 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-0\test_txn_ts_coerced_to_datetim0\data.xlsx
+[INFO] 2026-03-30 15:21:25,842 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-0\\test_txn_ts_coerced_to_datetim0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:21:25,872 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-0\test_amount_coerced_to_float0\data.xlsx
+[INFO] 2026-03-30 15:21:25,896 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-0\\test_amount_coerced_to_float0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:21:25,923 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-0\test_missing_narration_filled0\data.xlsx
+[INFO] 2026-03-30 15:21:25,943 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-0\\test_missing_narration_filled0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:21:25,971 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-0\test_missing_txn_id_rows_dropp0\data.xlsx
+[INFO] 2026-03-30 15:21:25,995 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-0\\test_missing_txn_id_rows_dropp0\\data.xlsx', 'errors': [], 'warnings': ['Dropped 1 rows missing txn_id or amount'], 'rows_dropped': 1, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:21:26,036 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-0\test_duplicate_txn_id_removed0\data.xlsx
+[INFO] 2026-03-30 15:21:26,060 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-0\\test_duplicate_txn_id_removed0\\data.xlsx', 'errors': [], 'warnings': ['Removed 1 duplicate txn_id rows'], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:21:44,836 pickle_store — Saved pickle: processed_df_20260330_095144_c0e16264.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[INFO] 2026-03-30 15:21:44,861 pickle_store — Pickle verified OK — rows=10 | file=processed_df_20260330_095144_c0e16264.pkl
+[INFO] 2026-03-30 15:21:44,868 pickle_store — Saved pickle: processed_df_20260330_095144_41d55a89.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[ERROR] 2026-03-30 15:21:44,906 pickle_store — Checksum mismatch — stored=deadbeefdeadbeef, actual=be3e905afe3d13ac
+[INFO] 2026-03-30 15:21:44,910 postgres_store — [MOCK] Would insert 10 rows into Postgres.
+[INFO] 2026-03-30 15:21:44,913 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:44,926 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:21:44,930 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:44,934 polars_analytics — Analytics complete — daily_totals=2 rows, enriched=2 rows
+[INFO] 2026-03-30 15:21:44,938 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:44,941 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:21:44,947 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:44,955 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:21:44,959 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:44,961 polars_analytics — Analytics complete — daily_totals=3 rows, enriched=3 rows
+[INFO] 2026-03-30 15:21:44,964 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:21:44,968 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:21:44,982 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-1\test_valid_file_returns_all_co0\test_data.xlsx
+[INFO] 2026-03-30 15:21:45,008 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-1\\test_valid_file_returns_all_co0\\test_data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:21:45,021 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-1\test_missing_column_raises0\data.xlsx
+[INFO] 2026-03-30 15:21:45,057 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-1\test_txn_ts_coerced_to_datetim0\data.xlsx
+[INFO] 2026-03-30 15:21:45,080 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-1\\test_txn_ts_coerced_to_datetim0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:21:45,094 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-1\test_amount_coerced_to_float0\data.xlsx
+[INFO] 2026-03-30 15:21:45,117 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-1\\test_amount_coerced_to_float0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:21:45,131 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-1\test_missing_narration_filled0\data.xlsx
+[INFO] 2026-03-30 15:21:45,153 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-1\\test_missing_narration_filled0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:21:45,166 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-1\test_missing_txn_id_rows_dropp0\data.xlsx
+[INFO] 2026-03-30 15:21:45,187 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-1\\test_missing_txn_id_rows_dropp0\\data.xlsx', 'errors': [], 'warnings': ['Dropped 1 rows missing txn_id or amount'], 'rows_dropped': 1, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:21:45,203 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-1\test_duplicate_txn_id_removed0\data.xlsx
+[INFO] 2026-03-30 15:21:45,222 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-1\\test_duplicate_txn_id_removed0\\data.xlsx', 'errors': [], 'warnings': ['Removed 1 duplicate txn_id rows'], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:25:49,179 pickle_store — Saved pickle: processed_df_20260330_095549_b6b66535.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[INFO] 2026-03-30 15:25:49,206 pickle_store — Pickle verified OK — rows=10 | file=processed_df_20260330_095549_b6b66535.pkl
+[INFO] 2026-03-30 15:25:49,212 pickle_store — Saved pickle: processed_df_20260330_095549_2a3796ba.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[ERROR] 2026-03-30 15:25:49,252 pickle_store — Checksum mismatch — stored=deadbeefdeadbeef, actual=be3e905afe3d13ac
+[INFO] 2026-03-30 15:25:49,257 postgres_store — [MOCK] Would insert 10 rows into Postgres.
+[INFO] 2026-03-30 15:25:49,262 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:25:49,271 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:25:49,278 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:25:49,281 polars_analytics — Analytics complete — daily_totals=2 rows, enriched=2 rows
+[INFO] 2026-03-30 15:25:49,284 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:25:49,288 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:25:49,296 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:25:49,300 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:25:49,304 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:25:49,307 polars_analytics — Analytics complete — daily_totals=3 rows, enriched=3 rows
+[INFO] 2026-03-30 15:25:49,311 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:25:49,315 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:25:49,330 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-2\test_valid_file_returns_all_co0\test_data.xlsx
+[INFO] 2026-03-30 15:25:49,358 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-2\\test_valid_file_returns_all_co0\\test_data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:25:49,372 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-2\test_missing_column_raises0\data.xlsx
+[INFO] 2026-03-30 15:25:49,402 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-2\test_txn_ts_coerced_to_datetim0\data.xlsx
+[INFO] 2026-03-30 15:25:49,421 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-2\\test_txn_ts_coerced_to_datetim0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:25:49,433 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-2\test_amount_coerced_to_float0\data.xlsx
+[INFO] 2026-03-30 15:25:49,460 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-2\\test_amount_coerced_to_float0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:25:49,473 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-2\test_missing_narration_filled0\data.xlsx
+[INFO] 2026-03-30 15:25:49,496 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-2\\test_missing_narration_filled0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:25:49,508 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-2\test_missing_txn_id_rows_dropp0\data.xlsx
+[INFO] 2026-03-30 15:25:49,532 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-2\\test_missing_txn_id_rows_dropp0\\data.xlsx', 'errors': [], 'warnings': ['Dropped 1 rows missing txn_id or amount'], 'rows_dropped': 1, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:25:49,556 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-2\test_duplicate_txn_id_removed0\data.xlsx
+[INFO] 2026-03-30 15:25:49,582 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-2\\test_duplicate_txn_id_removed0\\data.xlsx', 'errors': [], 'warnings': ['Removed 1 duplicate txn_id rows'], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:27:01,010 pickle_store — Saved pickle: processed_df_20260330_095701_1a788a5c.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[INFO] 2026-03-30 15:27:01,031 pickle_store — Pickle verified OK — rows=10 | file=processed_df_20260330_095701_1a788a5c.pkl
+[INFO] 2026-03-30 15:27:01,037 pickle_store — Saved pickle: processed_df_20260330_095701_f9330b38.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[ERROR] 2026-03-30 15:27:01,072 pickle_store — Checksum mismatch — stored=deadbeefdeadbeef, actual=be3e905afe3d13ac
+[INFO] 2026-03-30 15:27:01,079 postgres_store — [MOCK] Would insert 10 rows into Postgres.
+[INFO] 2026-03-30 15:27:01,084 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:01,095 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:01,100 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:01,103 polars_analytics — Analytics complete — daily_totals=2 rows, enriched=2 rows
+[INFO] 2026-03-30 15:27:01,106 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:01,110 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:01,120 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:01,126 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:01,128 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:01,132 polars_analytics — Analytics complete — daily_totals=3 rows, enriched=3 rows
+[INFO] 2026-03-30 15:27:01,139 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:01,143 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:01,163 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-3\test_valid_file_returns_all_co0\test_data.xlsx
+[INFO] 2026-03-30 15:27:01,198 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-3\\test_valid_file_returns_all_co0\\test_data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:01,223 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-3\test_missing_column_raises0\data.xlsx
+[INFO] 2026-03-30 15:27:01,260 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-3\test_txn_ts_coerced_to_datetim0\data.xlsx
+[INFO] 2026-03-30 15:27:01,288 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-3\\test_txn_ts_coerced_to_datetim0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:01,310 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-3\test_amount_coerced_to_float0\data.xlsx
+[INFO] 2026-03-30 15:27:01,336 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-3\\test_amount_coerced_to_float0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:01,360 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-3\test_missing_narration_filled0\data.xlsx
+[INFO] 2026-03-30 15:27:01,383 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-3\\test_missing_narration_filled0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:01,412 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-3\test_missing_txn_id_rows_dropp0\data.xlsx
+[INFO] 2026-03-30 15:27:01,438 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-3\\test_missing_txn_id_rows_dropp0\\data.xlsx', 'errors': [], 'warnings': ['Dropped 1 rows missing txn_id or amount'], 'rows_dropped': 1, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:27:01,457 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-3\test_duplicate_txn_id_removed0\data.xlsx
+[INFO] 2026-03-30 15:27:01,484 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-3\\test_duplicate_txn_id_removed0\\data.xlsx', 'errors': [], 'warnings': ['Removed 1 duplicate txn_id rows'], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:27:15,718 pickle_store — Saved pickle: processed_df_20260330_095715_f4363fcf.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[INFO] 2026-03-30 15:27:15,744 pickle_store — Pickle verified OK — rows=10 | file=processed_df_20260330_095715_f4363fcf.pkl
+[INFO] 2026-03-30 15:27:15,747 pickle_store — Saved pickle: processed_df_20260330_095715_4cc1e194.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[ERROR] 2026-03-30 15:27:15,782 pickle_store — Checksum mismatch — stored=deadbeefdeadbeef, actual=be3e905afe3d13ac
+[INFO] 2026-03-30 15:27:15,786 postgres_store — [MOCK] Would insert 10 rows into Postgres.
+[INFO] 2026-03-30 15:27:15,791 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:15,803 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:15,806 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:15,810 polars_analytics — Analytics complete — daily_totals=2 rows, enriched=2 rows
+[INFO] 2026-03-30 15:27:15,812 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:15,816 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:15,821 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:15,826 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:15,829 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:15,832 polars_analytics — Analytics complete — daily_totals=3 rows, enriched=3 rows
+[INFO] 2026-03-30 15:27:15,834 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:15,837 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:15,852 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-4\test_valid_file_returns_all_co0\test_data.xlsx
+[INFO] 2026-03-30 15:27:15,876 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-4\\test_valid_file_returns_all_co0\\test_data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:15,885 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-4\test_missing_column_raises0\data.xlsx
+[INFO] 2026-03-30 15:27:15,920 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-4\test_txn_ts_coerced_to_datetim0\data.xlsx
+[INFO] 2026-03-30 15:27:15,936 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-4\\test_txn_ts_coerced_to_datetim0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:15,947 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-4\test_amount_coerced_to_float0\data.xlsx
+[INFO] 2026-03-30 15:27:15,972 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-4\\test_amount_coerced_to_float0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:15,983 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-4\test_missing_narration_filled0\data.xlsx
+[INFO] 2026-03-30 15:27:16,006 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-4\\test_missing_narration_filled0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:16,013 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-4\test_missing_txn_id_rows_dropp0\data.xlsx
+[INFO] 2026-03-30 15:27:16,031 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-4\\test_missing_txn_id_rows_dropp0\\data.xlsx', 'errors': [], 'warnings': ['Dropped 1 rows missing txn_id or amount'], 'rows_dropped': 1, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:27:16,052 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-4\test_duplicate_txn_id_removed0\data.xlsx
+[INFO] 2026-03-30 15:27:16,071 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-4\\test_duplicate_txn_id_removed0\\data.xlsx', 'errors': [], 'warnings': ['Removed 1 duplicate txn_id rows'], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:27:28,910 pickle_store — Saved pickle: processed_df_20260330_095728_c2cd19c8.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[INFO] 2026-03-30 15:27:28,931 pickle_store — Pickle verified OK — rows=10 | file=processed_df_20260330_095728_c2cd19c8.pkl
+[INFO] 2026-03-30 15:27:28,932 pickle_store — Saved pickle: processed_df_20260330_095728_6c66d0bf.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[ERROR] 2026-03-30 15:27:28,976 pickle_store — Checksum mismatch — stored=deadbeefdeadbeef, actual=be3e905afe3d13ac
+[INFO] 2026-03-30 15:27:28,982 postgres_store — [MOCK] Would insert 10 rows into Postgres.
+[INFO] 2026-03-30 15:27:28,986 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:28,993 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:28,999 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:29,002 polars_analytics — Analytics complete — daily_totals=2 rows, enriched=2 rows
+[INFO] 2026-03-30 15:27:29,006 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:29,010 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:29,017 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:29,021 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:29,024 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:29,027 polars_analytics — Analytics complete — daily_totals=3 rows, enriched=3 rows
+[INFO] 2026-03-30 15:27:29,030 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:29,034 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:29,045 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-5\test_valid_file_returns_all_co0\test_data.xlsx
+[INFO] 2026-03-30 15:27:29,071 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-5\\test_valid_file_returns_all_co0\\test_data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:29,085 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-5\test_missing_column_raises0\data.xlsx
+[INFO] 2026-03-30 15:27:29,113 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-5\test_txn_ts_coerced_to_datetim0\data.xlsx
+[INFO] 2026-03-30 15:27:29,132 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-5\\test_txn_ts_coerced_to_datetim0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:29,148 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-5\test_amount_coerced_to_float0\data.xlsx
+[INFO] 2026-03-30 15:27:29,163 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-5\\test_amount_coerced_to_float0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:29,178 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-5\test_missing_narration_filled0\data.xlsx
+[INFO] 2026-03-30 15:27:29,197 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-5\\test_missing_narration_filled0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:29,210 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-5\test_missing_txn_id_rows_dropp0\data.xlsx
+[INFO] 2026-03-30 15:27:29,230 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-5\\test_missing_txn_id_rows_dropp0\\data.xlsx', 'errors': [], 'warnings': ['Dropped 1 rows missing txn_id or amount'], 'rows_dropped': 1, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:27:29,242 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-5\test_duplicate_txn_id_removed0\data.xlsx
+[INFO] 2026-03-30 15:27:29,260 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-5\\test_duplicate_txn_id_removed0\\data.xlsx', 'errors': [], 'warnings': ['Removed 1 duplicate txn_id rows'], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:27:49,414 pickle_store — Saved pickle: processed_df_20260330_095749_f0906729.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[INFO] 2026-03-30 15:27:49,439 pickle_store — Pickle verified OK — rows=10 | file=processed_df_20260330_095749_f0906729.pkl
+[INFO] 2026-03-30 15:27:49,444 pickle_store — Saved pickle: processed_df_20260330_095749_bfcf88a2.pkl | rows=10 | checksum=be3e905afe3d13ac…
+[ERROR] 2026-03-30 15:27:49,485 pickle_store — Checksum mismatch — stored=deadbeefdeadbeef, actual=be3e905afe3d13ac
+[INFO] 2026-03-30 15:27:49,489 postgres_store — [MOCK] Would insert 10 rows into Postgres.
+[INFO] 2026-03-30 15:27:49,493 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:49,503 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:49,507 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:49,510 polars_analytics — Analytics complete — daily_totals=2 rows, enriched=2 rows
+[INFO] 2026-03-30 15:27:49,513 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:49,516 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:49,524 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:49,527 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:49,527 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:49,532 polars_analytics — Analytics complete — daily_totals=3 rows, enriched=3 rows
+[INFO] 2026-03-30 15:27:49,534 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:27:49,538 polars_analytics — Analytics complete — daily_totals=10 rows, enriched=10 rows
+[INFO] 2026-03-30 15:27:49,551 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-6\test_valid_file_returns_all_co0\test_data.xlsx
+[INFO] 2026-03-30 15:27:49,581 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-6\\test_valid_file_returns_all_co0\\test_data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:49,594 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-6\test_missing_column_raises0\data.xlsx
+[INFO] 2026-03-30 15:27:49,622 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-6\test_txn_ts_coerced_to_datetim0\data.xlsx
+[INFO] 2026-03-30 15:27:49,642 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-6\\test_txn_ts_coerced_to_datetim0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:49,654 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-6\test_amount_coerced_to_float0\data.xlsx
+[INFO] 2026-03-30 15:27:49,673 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-6\\test_amount_coerced_to_float0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:49,685 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-6\test_missing_narration_filled0\data.xlsx
+[INFO] 2026-03-30 15:27:49,707 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-6\\test_missing_narration_filled0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:27:49,718 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-6\test_missing_txn_id_rows_dropp0\data.xlsx
+[INFO] 2026-03-30 15:27:49,736 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-6\\test_missing_txn_id_rows_dropp0\\data.xlsx', 'errors': [], 'warnings': ['Dropped 1 rows missing txn_id or amount'], 'rows_dropped': 1, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:27:49,747 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-6\test_duplicate_txn_id_removed0\data.xlsx
+[INFO] 2026-03-30 15:27:49,769 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-6\\test_duplicate_txn_id_removed0\\data.xlsx', 'errors': [], 'warnings': ['Removed 1 duplicate txn_id rows'], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 9}
+[ERROR] 2026-03-30 15:29:33,917 views — Pipeline FAILED: C:\Users\nandp\Downloads\houseprice (1).csv: Expected .xlsx file, got: .csv
+Traceback (most recent call last):
+  File "C:\Users\nandp\Desktop\task python\ingestion\views.py", line 56, in _run_pipeline
+    df, report = read_and_validate(filepath)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nandp\Desktop\task python\pipeline\excel_reader.py", line 35, in read_and_validate
+    raise ValueError(f"Expected .xlsx file, got: {path.suffix}")
+ValueError: Expected .xlsx file, got: .csv
+[ERROR] 2026-03-30 15:31:15,112 views — Pipeline FAILED: C:\Users\nandp\Downloads\houseprice (1).csv: Expected .xlsx file, got: .csv
+Traceback (most recent call last):
+  File "C:\Users\nandp\Desktop\task python\ingestion\views.py", line 56, in _run_pipeline
+    df, report = read_and_validate(filepath)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nandp\Desktop\task python\pipeline\excel_reader.py", line 35, in read_and_validate
+    raise ValueError(f"Expected .xlsx file, got: {path.suffix}")
+ValueError: Expected .xlsx file, got: .csv
+[INFO] 2026-03-30 15:32:41,205 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-7\test_valid_file_returns_all_co0\test_data.xlsx
+[INFO] 2026-03-30 15:32:41,232 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-7\\test_valid_file_returns_all_co0\\test_data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:32:41,259 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-7\test_missing_column_raises0\data.xlsx
+[INFO] 2026-03-30 15:32:41,303 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-7\test_txn_ts_coerced_to_datetim0\data.xlsx
+[INFO] 2026-03-30 15:32:41,335 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-7\\test_txn_ts_coerced_to_datetim0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:32:41,347 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-7\test_amount_coerced_to_float0\data.xlsx
+[INFO] 2026-03-30 15:32:41,369 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-7\\test_amount_coerced_to_float0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:32:41,383 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-7\test_missing_narration_filled0\data.xlsx
+[INFO] 2026-03-30 15:32:41,405 excel_reader — Cleaned DataFrame: 10 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-7\\test_missing_narration_filled0\\data.xlsx', 'errors': [], 'warnings': [], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 10}
+[INFO] 2026-03-30 15:32:41,419 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-7\test_missing_txn_id_rows_dropp0\data.xlsx
+[INFO] 2026-03-30 15:32:41,443 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-7\\test_missing_txn_id_rows_dropp0\\data.xlsx', 'errors': [], 'warnings': ['Dropped 1 rows missing txn_id or amount'], 'rows_dropped': 1, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:32:41,455 excel_reader — Reading Excel file: C:\Users\nandp\AppData\Local\Temp\pytest-of-nandp\pytest-7\test_duplicate_txn_id_removed0\data.xlsx
+[INFO] 2026-03-30 15:32:41,477 excel_reader — Cleaned DataFrame: 9 rows | Report: {'file': 'C:\\Users\\nandp\\AppData\\Local\\Temp\\pytest-of-nandp\\pytest-7\\test_duplicate_txn_id_removed0\\data.xlsx', 'errors': [], 'warnings': ['Removed 1 duplicate txn_id rows'], 'rows_dropped': 0, 'raw_rows': 10, 'clean_rows': 9}
+[INFO] 2026-03-30 15:33:30,711 excel_reader — Reading CSV file: C:\Users\nandp\Downloads\houseprice (1).csv
+[ERROR] 2026-03-30 15:33:30,732 views — Pipeline FAILED: C:\Users\nandp\Downloads\houseprice (1).csv: Missing required columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']
+Traceback (most recent call last):
+  File "C:\Users\nandp\Desktop\task python\ingestion\views.py", line 56, in _run_pipeline
+    df, report = read_and_validate(filepath)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nandp\Desktop\task python\pipeline\excel_reader.py", line 47, in read_and_validate
+    raise ValueError(f"Missing required columns: {missing_cols}")
+ValueError: Missing required columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']
+[INFO] 2026-03-30 15:33:43,353 pickle_store — Pickle verified OK — rows=4717 | file=processed_df_20260330_095052_9a9af630.pkl
+[INFO] 2026-03-30 15:33:43,353 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:33:43,394 polars_analytics — Analytics complete — daily_totals=4161 rows, enriched=4717 rows
+[INFO] 2026-03-30 15:41:18,364 excel_reader — Reading CSV file: C:\Users\nandp\Desktop\task python\incoming\Housing (1).csv
+[ERROR] 2026-03-30 15:41:18,372 views — Pipeline FAILED: C:\Users\nandp\Desktop\task python\incoming\Housing (1).csv: Missing required columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']
+Traceback (most recent call last):
+  File "C:\Users\nandp\Desktop\task python\ingestion\views.py", line 56, in _run_pipeline
+    df, report = read_and_validate(filepath)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nandp\Desktop\task python\pipeline\excel_reader.py", line 47, in read_and_validate
+    raise ValueError(f"Missing required columns: {missing_cols}")
+ValueError: Missing required columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']
+[INFO] 2026-03-30 15:41:34,120 pickle_store — Pickle verified OK — rows=4717 | file=processed_df_20260330_095052_9a9af630.pkl
+[INFO] 2026-03-30 15:46:12,997 excel_reader — Reading CSV file: Housing (1).csv
+[WARNING] 2026-03-30 15:46:13,002 excel_reader — Missing required columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']. Schemaless mode.
+[INFO] 2026-03-30 15:46:13,002 excel_reader — Cleaned DataFrame: 545 rows | Report: {'file': 'Housing (1).csv', 'errors': [], 'warnings': ["Missing standard columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']"], 'rows_dropped': 0, 'raw_rows': 545, 'clean_rows': 545}
+[INFO] 2026-03-30 15:46:13,002 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:46:13,002 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:46:13,018 pickle_store — Saved pickle: processed_df_20260330_101613_42383946.pkl | rows=545 | checksum=153491f8da3e642a…
+[INFO] 2026-03-30 15:46:13,035 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101613_42383946.pkl
+[INFO] 2026-03-30 15:47:05,418 excel_reader — Reading CSV file: Housing (1).csv
+[WARNING] 2026-03-30 15:47:05,422 excel_reader — Missing required columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']. Schemaless mode.
+[INFO] 2026-03-30 15:47:05,423 excel_reader — Cleaned DataFrame: 545 rows | Report: {'file': 'Housing (1).csv', 'errors': [], 'warnings': ["Missing standard columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']"], 'rows_dropped': 0, 'raw_rows': 545, 'clean_rows': 545}
+[INFO] 2026-03-30 15:47:05,423 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:47:05,423 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:47:05,435 pickle_store — Saved pickle: processed_df_20260330_101705_705bd733.pkl | rows=545 | checksum=153491f8da3e642a…
+[INFO] 2026-03-30 15:47:05,457 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101705_705bd733.pkl
+[WARNING] 2026-03-30 15:47:09,560 postgres_store — Postgres unavailable (connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+). Running in mock mode.
+[INFO] 2026-03-30 15:47:09,576 excel_reader — Reading CSV file: Housing (1).csv
+[WARNING] 2026-03-30 15:47:09,579 excel_reader — Missing required columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']. Schemaless mode.
+[INFO] 2026-03-30 15:47:09,579 excel_reader — Cleaned DataFrame: 545 rows | Report: {'file': 'Housing (1).csv', 'errors': [], 'warnings': ["Missing standard columns: ['txn_id', 'account_id', 'txn_ts', 'amount', 'currency', 'narration']"], 'rows_dropped': 0, 'raw_rows': 545, 'clean_rows': 545}
+[INFO] 2026-03-30 15:47:09,579 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:47:09,579 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:47:09,586 pickle_store — Saved pickle: processed_df_20260330_101709_55553f67.pkl | rows=545 | checksum=153491f8da3e642a…
+[WARNING] 2026-03-30 15:47:13,647 postgres_store — Postgres unavailable (connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+). Running in mock mode.
+[INFO] 2026-03-30 15:47:13,648 postgres_store — [MOCK] setup_tables skipped — no DB connection.
+[WARNING] 2026-03-30 15:47:13,649 postgres_store — Missing DB columns ['txn_id', 'amount', 'narration']. Bypassing Postgres insert.
+[INFO] 2026-03-30 15:47:13,655 views — Pipeline SUCCESS: Housing (1).csv
+[INFO] 2026-03-30 15:47:53,254 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:47:53,254 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:47:53,255 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:48:52,631 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:48:52,632 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:48:52,632 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:02,457 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:02,457 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:02,458 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:10,716 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:10,716 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:10,716 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:12,708 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:12,708 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:12,708 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:27,056 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:51,555 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:51,555 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:51,555 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:52,173 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:52,173 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:52,174 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:52,446 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:52,446 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:52,448 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:52,976 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:52,977 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:52,977 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:53,007 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:53,007 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:53,007 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:53,039 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:53,039 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:53,039 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:53,069 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:53,069 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:53,069 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:53,098 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:53,098 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:53,098 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:49:53,129 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:49:53,130 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:49:53,130 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:51:18,798 excel_reader — Reading CSV file: Housing (1).csv
+[WARNING] 2026-03-30 15:51:18,817 excel_reader — Missing required columns: ['currency']. Schemaless mode.
+[INFO] 2026-03-30 15:51:18,822 excel_reader — Cleaned DataFrame: 545 rows | Report: {'file': 'Housing (1).csv', 'errors': [], 'warnings': ["Missing standard columns: ['currency']"], 'rows_dropped': 0, 'raw_rows': 545, 'clean_rows': 545}
+[INFO] 2026-03-30 15:51:18,822 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:51:18,839 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:51:18,850 pickle_store — Saved pickle: processed_df_20260330_102118_c92cec8a.pkl | rows=545 | checksum=39e9e6fde077f21d…
+[INFO] 2026-03-30 15:51:18,873 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102118_c92cec8a.pkl
+[WARNING] 2026-03-30 15:51:22,956 postgres_store — Postgres unavailable (connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+). Running in mock mode.
+[INFO] 2026-03-30 15:51:22,967 views — File already processed: Housing (1).csv
+[INFO] 2026-03-30 15:52:28,210 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:52:28,210 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:52:28,211 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:52:28,813 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:52:28,813 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:52:28,813 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:52:29,028 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:52:29,028 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:52:29,028 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:52:29,230 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:52:29,230 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:52:29,230 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:52:38,384 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:52:38,384 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:52:38,384 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:52:41,022 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:52:41,023 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:52:41,023 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:53:14,481 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_101709_55553f67.pkl
+[INFO] 2026-03-30 15:53:14,481 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 15:53:14,481 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 15:57:44,640 excel_reader — Reading CSV file: Housing (1).csv
+[WARNING] 2026-03-30 15:57:44,648 excel_reader — Missing required columns: ['currency']. Schemaless mode.
+[INFO] 2026-03-30 15:57:44,652 excel_reader — Cleaned DataFrame: 545 rows | Report: {'file': 'Housing (1).csv', 'errors': [], 'warnings': ["Missing standard columns: ['currency']"], 'rows_dropped': 0, 'raw_rows': 545, 'clean_rows': 545}
+[INFO] 2026-03-30 15:57:44,652 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:57:44,663 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:57:44,674 pickle_store — Saved pickle: processed_df_20260330_102744_d2668b75.pkl | rows=545 | checksum=22e327d3817fc761…
+[INFO] 2026-03-30 15:57:44,703 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102744_d2668b75.pkl
+[WARNING] 2026-03-30 15:57:48,771 postgres_store — Postgres unavailable (connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+). Running in mock mode.
+[INFO] 2026-03-30 15:57:48,788 excel_reader — Reading CSV file: Housing (1).csv
+[WARNING] 2026-03-30 15:57:48,796 excel_reader — Missing required columns: ['currency']. Schemaless mode.
+[INFO] 2026-03-30 15:57:48,799 excel_reader — Cleaned DataFrame: 545 rows | Report: {'file': 'Housing (1).csv', 'errors': [], 'warnings': ["Missing standard columns: ['currency']"], 'rows_dropped': 0, 'raw_rows': 545, 'clean_rows': 545}
+[INFO] 2026-03-30 15:57:48,799 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:57:48,804 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:57:48,811 pickle_store — Saved pickle: processed_df_20260330_102748_8e53db02.pkl | rows=545 | checksum=1c9036ec71d035f7…
+[WARNING] 2026-03-30 15:57:52,889 postgres_store — Postgres unavailable (connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+). Running in mock mode.
+[INFO] 2026-03-30 15:57:52,889 postgres_store — [MOCK] setup_tables skipped — no DB connection.
+[INFO] 2026-03-30 15:57:52,892 postgres_store — [MOCK] Would insert 545 rows into Postgres.
+[INFO] 2026-03-30 15:57:52,899 views — Pipeline SUCCESS: Housing (1).csv
+[INFO] 2026-03-30 15:58:06,512 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102748_8e53db02.pkl
+[INFO] 2026-03-30 15:58:06,512 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:58:06,522 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:58:18,001 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102748_8e53db02.pkl
+[INFO] 2026-03-30 15:58:18,001 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:58:18,007 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:58:20,395 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102748_8e53db02.pkl
+[INFO] 2026-03-30 15:58:20,395 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:58:20,402 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:58:20,860 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102748_8e53db02.pkl
+[INFO] 2026-03-30 15:58:20,860 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:58:20,868 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:58:21,110 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102748_8e53db02.pkl
+[INFO] 2026-03-30 15:58:21,110 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:58:21,118 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:58:21,318 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102748_8e53db02.pkl
+[INFO] 2026-03-30 15:58:21,318 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:58:21,324 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:58:21,513 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102748_8e53db02.pkl
+[INFO] 2026-03-30 15:58:21,513 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:58:21,521 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:59:09,063 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102748_8e53db02.pkl
+[INFO] 2026-03-30 15:59:09,063 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:59:09,071 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 15:59:31,284 pickle_store — Pickle verified OK — rows=545 | file=processed_df_20260330_102748_8e53db02.pkl
+[INFO] 2026-03-30 15:59:31,285 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[INFO] 2026-03-30 15:59:31,291 polars_analytics — Analytics complete — daily_totals=90 rows, enriched=545 rows
+[INFO] 2026-03-30 16:00:03,627 excel_reader — Reading Excel file: C:\Users\nandp\Desktop\task python\incoming\company.xlsx
+[WARNING] 2026-03-30 16:00:03,998 excel_reader — Missing required columns: ['account_id', 'amount', 'currency']. Schemaless mode.
+[INFO] 2026-03-30 16:00:04,000 excel_reader — Cleaned DataFrame: 11 rows | Report: {'file': 'C:\\Users\\nandp\\Desktop\\task python\\incoming\\company.xlsx', 'errors': [], 'warnings': ["Missing standard columns: ['account_id', 'amount', 'currency']"], 'rows_dropped': 0, 'raw_rows': 11, 'clean_rows': 11}
+[INFO] 2026-03-30 16:00:04,001 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 16:00:04,001 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 16:00:04,029 pickle_store — Saved pickle: processed_df_20260330_103004_31f34fb4.pkl | rows=11 | checksum=671be3bc4d97f09d…
+[WARNING] 2026-03-30 16:00:08,098 postgres_store — Postgres unavailable (connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+). Running in mock mode.
+[INFO] 2026-03-30 16:00:08,098 postgres_store — [MOCK] setup_tables skipped — no DB connection.
+[WARNING] 2026-03-30 16:00:08,100 postgres_store — Missing DB columns ['txn_id', 'amount', 'narration']. Bypassing Postgres insert.
+[INFO] 2026-03-30 16:00:08,110 views — Pipeline SUCCESS: C:\Users\nandp\Desktop\task python\incoming\company.xlsx
+[INFO] 2026-03-30 16:00:09,970 pickle_store — Pickle verified OK — rows=11 | file=processed_df_20260330_103004_31f34fb4.pkl
+[INFO] 2026-03-30 16:00:25,226 pickle_store — Pickle verified OK — rows=11 | file=processed_df_20260330_103004_31f34fb4.pkl
+[INFO] 2026-03-30 16:00:25,227 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 16:00:25,227 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 16:00:42,438 pickle_store — Pickle verified OK — rows=11 | file=processed_df_20260330_103004_31f34fb4.pkl
+[INFO] 2026-03-30 16:00:42,439 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 16:00:42,439 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 16:00:44,428 pickle_store — Pickle verified OK — rows=11 | file=processed_df_20260330_103004_31f34fb4.pkl
+[INFO] 2026-03-30 16:00:44,428 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 16:00:44,431 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 16:00:44,659 pickle_store — Pickle verified OK — rows=11 | file=processed_df_20260330_103004_31f34fb4.pkl
+[INFO] 2026-03-30 16:00:44,659 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 16:00:44,659 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 16:00:44,870 pickle_store — Pickle verified OK — rows=11 | file=processed_df_20260330_103004_31f34fb4.pkl
+[INFO] 2026-03-30 16:00:44,871 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 16:00:44,871 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.
+[INFO] 2026-03-30 16:00:45,061 pickle_store — Pickle verified OK — rows=11 | file=processed_df_20260330_103004_31f34fb4.pkl
+[INFO] 2026-03-30 16:00:45,061 polars_analytics — Starting Polars LazyFrame analytics pipeline
+[WARNING] 2026-03-30 16:00:45,062 polars_analytics — Missing analytics columns ['amount', 'txn_ts', 'account_id', 'txn_id']. Bypassing analytics.

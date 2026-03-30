@@ -1,0 +1,66 @@
+﻿python : C:\Users\nandp\Ap
+pData\Local\Programs\Pytho
+n\Python311\Lib\site-packa
+ges\pytest_asyncio\plugin.
+py:247: 
+PytestDeprecationWarning: 
+The configuration option "
+asyncio_default_fixture_lo
+op_scope" is unset.
+At line:1 char:1
++ python -m pytest tests/ 
+--tb=line -q 2>&1 | 
+Out-File -FilePath logs\t 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (C  
+  :\Users\nandp\...cope   
+ " is unset.:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+The event loop scope for 
+asynchronous fixtures 
+will default to the 
+fixture caching scope. 
+Future versions of 
+pytest-asyncio will 
+default the loop scope 
+for asynchronous fixtures 
+to function scope. Set 
+the default fixture loop 
+scope explicitly in order 
+to avoid unexpected 
+behavior in the future. 
+Valid fixture loop scopes 
+are: "function", "class", 
+"module", "package", 
+"session"
+
+  warnings.warn(PytestDepr
+ecationWarning(_DEFAULT_FI
+XTURE_LOOP_SCOPE_UNSET))
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-8.3.5, pluggy-1.6.0
+django: version: 4.2.29, settings: data_ingestion.settings (from ini)
+rootdir: C:\Users\nandp\Desktop\task python
+configfile: pytest.ini
+plugins: anyio-4.11.0, langsmith-0.7.22, asyncio-1.3.0, django-4.12.0, flask-1.3.0, typeguard-4.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 21 items
+
+tests\test_idempotency.py ......                                         [ 28%]
+tests\test_rolling_metric.py ......                                      [ 57%]
+tests\test_schema_validation.py .........                                [100%]
+
+============================== warnings summary ===============================
+tests/test_rolling_metric.py: 14 warnings
+  C:\Users\nandp\Desktop\task python\pipeline\polars_analytics.py:56: DeprecationWarning: the argument `min_periods` for `Expr.rolling_sum` is deprecated. It was renamed to `min_samples` in version 1.21.0.
+    .rolling_sum(window_size=7, min_periods=1)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 21 passed, 14 warnings in 1.56s =======================

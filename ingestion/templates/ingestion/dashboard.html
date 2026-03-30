@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Ingestion Dashboard</title>
+  <meta name="description" content="Monitor and manage Excel file ingestion pipeline runs, metrics, and analytics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --surface2: #252840;
+      --border: #2e3155;
+      --accent: #6c63ff;
+      --accent2: #00d4aa;
+      --danger: #ff5e5e;
+      --warn: #ffb347;
+      --success: #4ade80;
+      --text: #e2e8f0;
+      --muted: #7c87a0;
+      --radius: 12px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    /* ── Nav ──────────────────────────────────────────────────── */
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav-brand {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    /* ── Layout ───────────────────────────────────────────────── */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    h1 { font-size: 1.6rem; font-weight: 700; margin-bottom: 0.25rem; }
+    .subtitle { color: var(--muted); font-size: 0.875rem; margin-bottom: 2rem; }
+
+    /* ── Summary cards ────────────────────────────────────────── */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+    .card-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+    .card-value {
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .card.success .card-value { color: var(--success); }
+    .card.failed  .card-value { color: var(--danger); }
+    .card.pending .card-value { color: var(--warn); }
+
+    /* ── Section header ───────────────────────────────────────── */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+    .section-title { font-size: 1rem; font-weight: 600; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+      transition: opacity .2s, transform .15s;
+    }
+    .btn:hover { opacity: 0.88; transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-ghost { background: var(--surface2); color: var(--text); border: 1px solid var(--border); }
+
+    /* ── Table ────────────────────────────────────────────────── */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    thead { background: var(--surface2); }
+    th {
+      padding: 0.75rem 1rem;
+      text-align: left;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+      color: var(--muted);
+    }
+    td { padding: 0.8rem 1rem; border-top: 1px solid var(--border); }
+    tbody tr:hover { background: var(--surface2); }
+
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 100px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+    }
+    .badge-success { background: rgba(74,222,128,.15); color: var(--success); }
+    .badge-failed  { background: rgba(255,94 ,94, .15); color: var(--danger); }
+    .badge-processing { background: rgba(108,99,255,.15); color: var(--accent); }
+    .badge-pending { background: rgba(255,179,71,.15); color: var(--warn); }
+
+    .empty {
+      padding: 3rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* ── QA panel ─────────────────────────────────────────────── */
+    .qa-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    .qa-panel h2 { font-size: 1rem; font-weight: 600; margin-bottom: 1rem; }
+    .qa-row { display: flex; gap: 0.75rem; }
+    .qa-input {
+      flex: 1;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.65rem 1rem;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.875rem;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .qa-input:focus { border-color: var(--accent); }
+    #qa-answer {
+      margin-top: 1rem;
+      padding: 1rem 1.25rem;
+      background: var(--surface2);
+      border-left: 3px solid var(--accent2);
+      border-radius: 8px;
+      font-size: 0.875rem;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-brand">⚡ DataIngestion</span>
+  <div class="nav-links">
+    <a href="/">Dashboard</a>
+    <a href="/trigger/">Process File</a>
+    <a href="/admin/">Admin</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Pipeline Dashboard</h1>
+  <p class="subtitle">Real-time monitoring of Excel ingestion pipeline runs</p>
+
+  <!-- Summary cards -->
+  <div class="cards">
+    <div class="card">
+      <div class="card-label">Total Files</div>
+      <div class="card-value">{{ summary.total_files }}</div>
+    </div>
+    <div class="card success">
+      <div class="card-label">Succeeded</div>
+      <div class="card-value">{{ summary.success }}</div>
+    </div>
+    <div class="card failed">
+      <div class="card-label">Failed</div>
+      <div class="card-value">{{ summary.failed }}</div>
+    </div>
+    <div class="card pending">
+      <div class="card-label">Pending</div>
+      <div class="card-value">{{ summary.pending }}</div>
+    </div>
+  </div>
+
+  <!-- Files table -->
+  <div class="section-header">
+    <span class="section-title">Recent Pipeline Runs (last 20)</span>
+    <a href="/trigger/" class="btn btn-primary">+ Process File</a>
+  </div>
+
+  <div class="table-wrap">
+    {% if files %}
+    <table>
+      <thead>
+        <tr>
+          <th>File</th>
+          <th>Status</th>
+          <th>Rows (raw → clean)</th>
+          <th>Total Amount</th>
+          <th>Accounts</th>
+          <th>Top Account</th>
+          <th>Pickle</th>
+          <th>Processed At</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for f in files %}
+        <tr>
+          <td style="font-weight:500; max-width:200px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="{{ f.filepath }}">
+            {{ f.filename }}
+          </td>
+          <td>
+            {% if f.status == 'SUCCESS' %}<span class="badge badge-success">Success</span>
+            {% elif f.status == 'FAILED' %}<span class="badge badge-failed">Failed</span>
+            {% elif f.status == 'PROCESSING' %}<span class="badge badge-processing">Processing</span>
+            {% else %}<span class="badge badge-pending">Pending</span>{% endif %}
+          </td>
+          <td>{{ f.raw_rows|default:"—" }} → {{ f.clean_rows|default:"—" }}</td>
+          <td>{% if f.total_amount %}{{ f.total_amount|floatformat:2 }}{% else %}—{% endif %}</td>
+          <td>{{ f.unique_accounts|default:"—" }}</td>
+          <td><code>{{ f.top_account|default:"—" }}</code></td>
+          <td style="font-size:0.75rem; color:var(--muted);">
+            {% if f.pickle_path %}✓ Saved{% else %}—{% endif %}
+          </td>
+          <td style="color:var(--muted); font-size:0.8rem;">{{ f.created_at|date:"Y-m-d H:i" }}</td>
+          <td>
+            <a href="{% url 'view_data' f.id %}" class="btn btn-ghost" style="padding: 0.3rem 0.6rem; font-size: 0.75rem;">View Data</a>
+            <form action="{% url 'delete_record' f.id %}" method="POST" style="display:inline;" onsubmit="return confirm('Delete this record and its data?');">
+              {% csrf_token %}
+              <button type="submit" class="btn btn-ghost" style="padding: 0.3rem 0.6rem; font-size: 0.75rem; color: var(--danger); border-color: rgba(255,94,94,0.3); background: rgba(255,94,94,0.05);">Delete</button>
+            </form>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% else %}
+    <div class="empty">
+      No pipeline runs yet. <a href="/trigger/" style="color:var(--accent);">Process your first file →</a>
+    </div>
+    {% endif %}
+  </div>
+
+  <!-- LangChain QA -->
+  <div class="qa-panel">
+    <h2>🤖 Ask the Analytics Agent</h2>
+    <div class="qa-row">
+      <input id="qa-question" class="qa-input" type="text"
+             placeholder="e.g. top 5 accounts by 7-day spike, summarize anomalies…" />
+      <button class="btn btn-primary" onclick="askQA()">Ask</button>
+    </div>
+    <div id="qa-answer"></div>
+  </div>
+</div>
+
+<script>
+async function askQA() {
+  const q = document.getElementById('qa-question').value.trim();
+  if (!q) return;
+  const answerEl = document.getElementById('qa-answer');
+  answerEl.style.display = 'block';
+  answerEl.textContent = 'Thinking…';
+
+  const fd = new FormData();
+  fd.append('question', q);
+  fd.append('csrfmiddlewaretoken', '{{ csrf_token }}');
+
+  try {
+    const res = await fetch('/ask/', { method: 'POST', body: fd });
+    const data = await res.json();
+    answerEl.textContent = data.answer || data.error || 'No answer.';
+  } catch (e) {
+    answerEl.textContent = 'Error: ' + e.message;
+  }
+}
+document.getElementById('qa-question').addEventListener('keydown', e => {
+  if (e.key === 'Enter') askQA();
+});
+</script>
+
+</body>
+</html>

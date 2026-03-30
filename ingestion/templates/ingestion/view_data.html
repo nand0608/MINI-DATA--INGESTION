@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Data — {{ record.filename }}</title>
+  <style>
+    :root {
+      --bg: #121212; --surface: #1e1e1e; --text: #e0e0e0;
+      --border: #333; --primary: #3b82f6;
+    }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, system-ui, sans-serif;
+      margin: 0; padding: 2rem;
+    }
+    .header {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 1rem;
+    }
+    a.btn {
+      color: var(--text); text-decoration: none;
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 6px 12px; border-radius: 4px;
+    }
+    a.btn:hover { background: #2a2a2a; }
+    .table-container {
+      background: var(--surface); padding: 1rem;
+      border-radius: 8px; border: 1px solid var(--border);
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: #252528; }
+    .error { color: #ef4444; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h2>Data Preview (First 100 rows): {{ record.filename }}</h2>
+    <a href="/" class="btn">← Back to Dashboard</a>
+  </div>
+  
+  <div class="table-container">
+    {{ table_html|safe }}
+  </div>
+</body>
+</html>

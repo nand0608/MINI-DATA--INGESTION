@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trigger Pipeline — DataIngestion</title>
+  <meta name="description" content="Submit an Excel file path to trigger the data-ingestion pipeline." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0f1117; --surface: #1a1d2e; --surface2: #252840;
+      --border: #2e3155; --accent: #6c63ff; --accent2: #00d4aa;
+      --danger: #ff5e5e; --success: #4ade80; --text: #e2e8f0;
+      --muted: #7c87a0; --radius: 12px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+    nav {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 0 2rem; display: flex; align-items: center;
+      justify-content: space-between; height: 60px; position: sticky; top: 0; z-index: 100;
+    }
+    .nav-brand {
+      font-size: 1.1rem; font-weight: 700;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .nav-links a {
+      color: var(--muted); text-decoration: none; margin-left: 1.5rem;
+      font-size: 0.875rem; font-weight: 500; transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    .container { max-width: 640px; margin: 4rem auto; padding: 0 1.5rem; }
+
+    h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--muted); font-size: 0.875rem; margin-bottom: 2rem; line-height: 1.6; }
+
+    .form-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 2rem;
+    }
+
+    .form-group { margin-bottom: 1.5rem; }
+    label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted);
+            text-transform: uppercase; letter-spacing: .5px; margin-bottom: 0.5rem; }
+    input[type="text"] {
+      width: 100%; background: var(--surface2); border: 1px solid var(--border);
+      border-radius: 8px; padding: 0.75rem 1rem; color: var(--text);
+      font-family: inherit; font-size: 0.9rem; outline: none; transition: border-color .2s;
+    }
+    input[type="text"]:focus { border-color: var(--accent); }
+
+    .hint { font-size: 0.75rem; color: var(--muted); margin-top: 0.4rem; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.75rem 1.5rem; border-radius: 8px; font-size: 0.9rem;
+      font-weight: 600; cursor: pointer; border: none; transition: opacity .2s, transform .15s;
+      width: 100%; justify-content: center;
+    }
+    .btn:hover { opacity: 0.88; transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #fff; }
+
+    .alert {
+      padding: 0.85rem 1rem; border-radius: 8px; font-size: 0.875rem;
+      margin-bottom: 1.5rem; border-left: 3px solid;
+    }
+    .alert-error { background: rgba(255,94,94,.1); border-color: var(--danger); color: var(--danger); }
+
+    .pipeline-steps {
+      margin-top: 2rem; background: var(--surface2);
+      border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem;
+    }
+    .pipeline-steps h3 { font-size: 0.85rem; font-weight: 600; margin-bottom: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .4px; }
+    .step {
+      display: flex; align-items: flex-start; gap: 0.75rem;
+      padding: 0.5rem 0; border-top: 1px solid var(--border); font-size: 0.85rem;
+    }
+    .step:first-of-type { border-top: none; }
+    .step-icon { width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+    .step-icon.a { background: rgba(108,99,255,.2); color: var(--accent); }
+    .step-icon.b { background: rgba(0,212,170,.2); color: var(--accent2); }
+    .step-icon.c { background: rgba(255,179,71,.2); color: #ffb347; }
+    .step-icon.d { background: rgba(74,222,128,.2); color: var(--success); }
+    .step-detail { line-height: 1.5; }
+    .step-detail strong { display: block; font-weight: 600; }
+    .step-detail span { color: var(--muted); font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-brand">⚡ DataIngestion</span>
+  <div class="nav-links">
+    <a href="/">Dashboard</a>
+    <a href="/trigger/">Process File</a>
+    <a href="/admin/">Admin</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Trigger Pipeline</h1>
+  <p class="subtitle">
+    Enter the path to a local <code>.xlsx</code> file. The pipeline will validate, analyze,
+    persist, and store results — then redirect you to the dashboard.
+  </p>
+
+  <div class="form-card">
+    {% if error %}
+    <div class="alert alert-error" role="alert">{{ error }}</div>
+    {% endif %}
+
+    <form method="POST" action="/trigger/" id="trigger-form" enctype="multipart/form-data">
+      {% csrf_token %}
+      <div class="form-group">
+        <label for="upload_file">Upload File (.xlsx, .csv)</label>
+        <input type="file" id="upload_file" name="upload_file" style="margin-top:0.5rem;" accept=".xlsx,.csv" />
+      </div>
+
+      <p style="text-align: center; color: var(--muted); font-size: 0.8rem; margin: 15px 0;">— OR —</p>
+
+      <div class="form-group">
+        <label for="filepath">File Path on Server</label>
+        <input
+          type="text"
+          id="filepath"
+          name="filepath"
+          placeholder="e.g. C:\Users\you\data\transactions.csv or sample_data.xlsx"
+          value="{{ request.POST.filepath|default:'' }}"
+          autocomplete="off"
+        />
+        <p class="hint">Use an absolute path or a path relative to the project root.</p>
+      </div>
+      <button type="submit" class="btn btn-primary" id="submit-btn" onclick="document.getElementById('filepath').removeAttribute('required')">
+        ▶ Run Pipeline
+      </button>
+    </form>
+  </div>
+
+  <!-- Pipeline overview -->
+  <div class="pipeline-steps">
+    <h3>What happens when you click Run?</h3>
+    <div class="step">
+      <div class="step-icon a">A</div>
+      <div class="step-detail">
+        <strong>Excel → Pandas</strong>
+        <span>Schema validation · dtype fixing · missing-value handling</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-icon b">B</div>
+      <div class="step-detail">
+        <strong>Polars LazyFrame Analytics</strong>
+        <span>Daily totals · 7-day rolling sum per account</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-icon c">C</div>
+      <div class="step-detail">
+        <strong>Pickle Persistence</strong>
+        <span>Versioned .pkl with SHA-256 integrity check</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-icon d">D</div>
+      <div class="step-detail">
+        <strong>Postgres + pgvector</strong>
+        <span>Batch insert with narration embeddings · similarity index</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.getElementById('trigger-form').addEventListener('submit', function() {
+  const btn = document.getElementById('submit-btn');
+  btn.textContent = '⏳ Processing…';
+  btn.disabled = true;
+});
+</script>
+
+</body>
+</html>

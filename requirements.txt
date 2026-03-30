@@ -1,0 +1,26 @@
+# Core
+Django>=4.2,<5.0
+python-dotenv>=1.0
+numpy>=1.24
+
+# Data Processing
+pandas>=2.0
+openpyxl>=3.1
+polars>=0.20
+
+# Database
+psycopg2-binary>=2.9
+pgvector>=0.2
+
+# FTP/SFTP
+paramiko>=3.0
+
+# LangChain / LangGraph (Bonus)
+langchain>=0.2
+langchain-community>=0.2
+langchain-openai>=0.1
+langgraph>=0.1
+
+# Testing
+pytest>=7.4
+pytest-django>=4.7
